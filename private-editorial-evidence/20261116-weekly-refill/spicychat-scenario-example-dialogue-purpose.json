@@ -1,0 +1,38 @@
+{
+  "domain": "spicychatai.fun",
+  "slug": "spicychat-scenario-example-dialogue-purpose",
+  "order": 8,
+  "reviewedAt": "2026-11-16T11:33:34.958Z",
+  "factsCheckedAt": "2026-11-16T11:33:06Z",
+  "contentSha256": "40abf3f2416eda1182aa46d0366c00b296c383075d351f079168cdcbcddc18b8",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "releaseAt": "2026-12-01T09:00:00.000Z",
+  "readerQuestion": "Which details belong in SpicyChat Scenario and Example Dialogue?",
+  "applicableClaims": [
+    {
+      "name": "SpicyChat Advanced Settings",
+      "url": "https://docs.spicychat.ai/product-guides/creating-chatbots/advanced-settings",
+      "note": "Describes optional scenario and example dialogue fields."
+    },
+    {
+      "name": "SpicyChat greeting guide",
+      "url": "https://docs.spicychat.ai/product-guides/creating-chatbots/greeting",
+      "note": "Defines the opening message and immediate setting."
+    }
+  ],
+  "exampleType": "Original illustrative workflow",
+  "proofOfExistingPublicPrefix": "research/prepublish-tested-seo-20261023/runs/2026-11-16-weekly-refill/sites/spicychatai.fun/baseline.json",
+  "illustration": {
+    "path": "public/assets/editorial-spicychat-scenario-example-dialogue-purpose.png",
+    "sha256": "3fced8fe426d9dc3d24ea831396bd96d17367eaa63a08d9a0a5e488d4571ca98",
+    "type": "Original editorial diagram",
+    "alt": "Write the situation once. Give the character a sample line. Make the greeting move forward."
+  },
+  "editorialReview": {
+    "readerAction": "Write the scene facts once and use an example to show how the fictional character speaks.",
+    "wordCount": 134,
+    "factBasis": "Primary sources and an explicitly fictional example. No product operation is claimed.",
+    "sourceLinksKeptInPrivateEvidence": true,
+    "productionReview": "The compiled Worker, all release boundaries and formal site are checked separately."
+  }
+}

@@ -159,6 +159,168 @@
         }
       ],
       "certificateDigest": "aa9e90a10e758b501ef8a8749b917a8686713b223cef9d6d7efed947aae6c017"
+    },
+    "spicychat-group-greeting-speaker-scenario": {
+      "schemaVersion": 1,
+      "domain": "spicychatai.fun",
+      "slug": "spicychat-group-greeting-speaker-scenario",
+      "order": 6,
+      "releaseAt": "2026-11-17T09:00:00.000Z",
+      "activationAt": "2026-11-17T09:00:00.000Z",
+      "contentSha256": "ed03fcf006db06f575360d4c304cf5de5d44753dc3f15c6ff216ab6516ccb914",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-11-16T11:33:34.958Z",
+      "factsCheckedAt": "2026-11-16T11:33:06Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Primary sources and an explicitly fictional example. No product operation is claimed."
+      },
+      "officialSources": [
+        {
+          "name": "SpicyChat Group Chat documentation",
+          "url": "https://docs.spicychat.ai/product-guides/group-chat",
+          "note": "Describes greeting speakers, shared scenarios, membership choices and group audiences.",
+          "checkedAt": "2026-11-16T11:33:06Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261116-weekly-refill/spicychat-group-greeting-speaker-scenario.json",
+              "sha256": "5d63e66d80f8a790b2d356dceb606f42ca7a02e4cf053629c61bc6cbc17e9eda"
+            }
+          ]
+        },
+        {
+          "name": "SpicyChat greeting guide",
+          "url": "https://docs.spicychat.ai/product-guides/creating-chatbots/greeting",
+          "note": "Defines the opening message and immediate setting.",
+          "checkedAt": "2026-11-16T11:33:06Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261116-weekly-refill/spicychat-group-greeting-speaker-scenario.json",
+              "sha256": "5d63e66d80f8a790b2d356dceb606f42ca7a02e4cf053629c61bc6cbc17e9eda"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "2e4b6c38df92813078acb873c8ba84f14e83634b09a891fb3639ed619f123563"
+    },
+    "spicychat-lorebook-specific-trigger-collision": {
+      "schemaVersion": 1,
+      "domain": "spicychatai.fun",
+      "slug": "spicychat-lorebook-specific-trigger-collision",
+      "order": 7,
+      "releaseAt": "2026-11-24T09:00:00.000Z",
+      "activationAt": "2026-11-24T09:00:00.000Z",
+      "contentSha256": "3419cedc0edfefbb978a996b508679315dcf21324c94a583a03d5c559a83eb10",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-11-16T11:33:34.958Z",
+      "factsCheckedAt": "2026-11-16T11:33:06Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Primary sources and an explicitly fictional example. No product operation is claimed."
+      },
+      "officialSources": [
+        {
+          "name": "SpicyChat Lorebook documentation",
+          "url": "https://docs.spicychat.ai/product-guides/lorebook",
+          "note": "Explains shared keyword matches and specific triggers.",
+          "checkedAt": "2026-11-16T11:33:06Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261116-weekly-refill/spicychat-lorebook-specific-trigger-collision.json",
+              "sha256": "5e2abf8516d7333a710c2603f01f05476f9a12805495382c85fa18906a4649fd"
+            }
+          ]
+        },
+        {
+          "name": "SpicyChat Advanced Settings",
+          "url": "https://docs.spicychat.ai/product-guides/creating-chatbots/advanced-settings",
+          "note": "Describes optional scenario and example dialogue fields.",
+          "checkedAt": "2026-11-16T11:33:06Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261116-weekly-refill/spicychat-lorebook-specific-trigger-collision.json",
+              "sha256": "5e2abf8516d7333a710c2603f01f05476f9a12805495382c85fa18906a4649fd"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "902881f21da4e574a4bc60ec19f88f4ced0b5e833ba0c3c2edf4491e66f9ed98"
+    },
+    "spicychat-scenario-example-dialogue-purpose": {
+      "schemaVersion": 1,
+      "domain": "spicychatai.fun",
+      "slug": "spicychat-scenario-example-dialogue-purpose",
+      "order": 8,
+      "releaseAt": "2026-12-01T09:00:00.000Z",
+      "activationAt": "2026-12-01T09:00:00.000Z",
+      "contentSha256": "40abf3f2416eda1182aa46d0366c00b296c383075d351f079168cdcbcddc18b8",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-11-16T11:33:34.958Z",
+      "factsCheckedAt": "2026-11-16T11:33:06Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Primary sources and an explicitly fictional example. No product operation is claimed."
+      },
+      "officialSources": [
+        {
+          "name": "SpicyChat Advanced Settings",
+          "url": "https://docs.spicychat.ai/product-guides/creating-chatbots/advanced-settings",
+          "note": "Describes optional scenario and example dialogue fields.",
+          "checkedAt": "2026-11-16T11:33:06Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261116-weekly-refill/spicychat-scenario-example-dialogue-purpose.json",
+              "sha256": "135a4ecf78a916570d919074de9806744c9c7038925826305b8a195662e5e727"
+            }
+          ]
+        },
+        {
+          "name": "SpicyChat greeting guide",
+          "url": "https://docs.spicychat.ai/product-guides/creating-chatbots/greeting",
+          "note": "Defines the opening message and immediate setting.",
+          "checkedAt": "2026-11-16T11:33:06Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261116-weekly-refill/spicychat-scenario-example-dialogue-purpose.json",
+              "sha256": "135a4ecf78a916570d919074de9806744c9c7038925826305b8a195662e5e727"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "8af956f07fbc5f342971ce58bdc1c8a220d441abe7ee0bf05ee61776096d2287"
     }
   }
 }

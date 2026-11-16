@@ -1,0 +1,38 @@
+{
+  "domain": "spicychatai.fun",
+  "slug": "spicychat-lorebook-specific-trigger-collision",
+  "order": 7,
+  "reviewedAt": "2026-11-16T11:33:34.958Z",
+  "factsCheckedAt": "2026-11-16T11:33:06Z",
+  "contentSha256": "3419cedc0edfefbb978a996b508679315dcf21324c94a583a03d5c559a83eb10",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "releaseAt": "2026-11-24T09:00:00.000Z",
+  "readerQuestion": "Why might a phrase bring the wrong SpicyChat Lorebook entry into a scene?",
+  "applicableClaims": [
+    {
+      "name": "SpicyChat Lorebook documentation",
+      "url": "https://docs.spicychat.ai/product-guides/lorebook",
+      "note": "Explains shared keyword matches and specific triggers."
+    },
+    {
+      "name": "SpicyChat Advanced Settings",
+      "url": "https://docs.spicychat.ai/product-guides/creating-chatbots/advanced-settings",
+      "note": "Describes optional scenario and example dialogue fields."
+    }
+  ],
+  "exampleType": "Original illustrative workflow",
+  "proofOfExistingPublicPrefix": "research/prepublish-tested-seo-20261023/runs/2026-11-16-weekly-refill/sites/spicychatai.fun/baseline.json",
+  "illustration": {
+    "path": "public/assets/editorial-spicychat-lorebook-specific-trigger-collision.png",
+    "sha256": "e3845f6a0aedd3c6bed8cbfdd4b939a1bd866cd9029c3b1a3fc73c89da4a5ca4",
+    "type": "Original editorial diagram",
+    "alt": "Find entries that share it. Use a full fictional name. Compare two example sentences."
+  },
+  "editorialReview": {
+    "readerAction": "Use a distinctive phrase so an unrelated location stays out of the scene.",
+    "wordCount": 145,
+    "factBasis": "Primary sources and an explicitly fictional example. No product operation is claimed.",
+    "sourceLinksKeptInPrivateEvidence": true,
+    "productionReview": "The compiled Worker, all release boundaries and formal site are checked separately."
+  }
+}

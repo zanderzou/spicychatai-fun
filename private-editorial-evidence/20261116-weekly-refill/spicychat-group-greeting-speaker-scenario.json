@@ -1,0 +1,38 @@
+{
+  "domain": "spicychatai.fun",
+  "slug": "spicychat-group-greeting-speaker-scenario",
+  "order": 6,
+  "reviewedAt": "2026-11-16T11:33:34.958Z",
+  "factsCheckedAt": "2026-11-16T11:33:06Z",
+  "contentSha256": "ed03fcf006db06f575360d4c304cf5de5d44753dc3f15c6ff216ab6516ccb914",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "releaseAt": "2026-11-17T09:00:00.000Z",
+  "readerQuestion": "How do I open a scene with more than one SpicyChat character?",
+  "applicableClaims": [
+    {
+      "name": "SpicyChat Group Chat documentation",
+      "url": "https://docs.spicychat.ai/product-guides/group-chat",
+      "note": "Describes greeting speakers, shared scenarios, membership choices and group audiences."
+    },
+    {
+      "name": "SpicyChat greeting guide",
+      "url": "https://docs.spicychat.ai/product-guides/creating-chatbots/greeting",
+      "note": "Defines the opening message and immediate setting."
+    }
+  ],
+  "exampleType": "Original illustrative workflow",
+  "proofOfExistingPublicPrefix": "research/prepublish-tested-seo-20261023/runs/2026-11-16-weekly-refill/sites/spicychatai.fun/baseline.json",
+  "illustration": {
+    "path": "public/assets/editorial-spicychat-group-greeting-speaker-scenario.png",
+    "sha256": "3c63caee31ed533f9815cf19cc4646c57ab59ffee10171d71bcf83b61dde8003",
+    "type": "Original editorial diagram",
+    "alt": "Give everyone one setting. Pick a reason for one to speak. Offer the player a choice."
+  },
+  "editorialReview": {
+    "readerAction": "Give the group one shared setting and let a selected speaker give the reader their first choice.",
+    "wordCount": 139,
+    "factBasis": "Primary sources and an explicitly fictional example. No product operation is claimed.",
+    "sourceLinksKeptInPrivateEvidence": true,
+    "productionReview": "The compiled Worker, all release boundaries and formal site are checked separately."
+  }
+}

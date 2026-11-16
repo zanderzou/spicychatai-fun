@@ -139,6 +139,81 @@
       ],
       "notBefore": "2026-11-06T07:48:23.066Z",
       "scheduleNote": "Keep approximately weekly spacing after the previous effective publication; original planned releaseAt retained."
+    },
+    {
+      "order": 6,
+      "slug": "spicychat-group-greeting-speaker-scenario",
+      "title": "Choose Who Speaks First in a SpicyChat Group",
+      "readerQuestion": "How do I open a scene with more than one SpicyChat character?",
+      "releaseAt": "2026-11-17T09:00:00.000Z",
+      "notBefore": "2026-11-17T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-16",
+      "reviewedSha256": "ed03fcf006db06f575360d4c304cf5de5d44753dc3f15c6ff216ab6516ccb914",
+      "wordCount": 139,
+      "editorialIntent": "Give the group one shared setting and let a selected speaker give the reader their first choice.",
+      "sources": [
+        [
+          "SpicyChat Group Chat documentation",
+          "https://docs.spicychat.ai/product-guides/group-chat"
+        ],
+        [
+          "SpicyChat greeting guide",
+          "https://docs.spicychat.ai/product-guides/creating-chatbots/greeting"
+        ]
+      ]
+    },
+    {
+      "order": 7,
+      "slug": "spicychat-lorebook-specific-trigger-collision",
+      "title": "Fix a SpicyChat Lorebook Keyword That Fires Too Often",
+      "readerQuestion": "Why might a phrase bring the wrong SpicyChat Lorebook entry into a scene?",
+      "releaseAt": "2026-11-24T09:00:00.000Z",
+      "notBefore": "2026-11-24T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-16",
+      "reviewedSha256": "3419cedc0edfefbb978a996b508679315dcf21324c94a583a03d5c559a83eb10",
+      "wordCount": 145,
+      "editorialIntent": "Use a distinctive phrase so an unrelated location stays out of the scene.",
+      "sources": [
+        [
+          "SpicyChat Lorebook documentation",
+          "https://docs.spicychat.ai/product-guides/lorebook"
+        ],
+        [
+          "SpicyChat Advanced Settings",
+          "https://docs.spicychat.ai/product-guides/creating-chatbots/advanced-settings"
+        ]
+      ]
+    },
+    {
+      "order": 8,
+      "slug": "spicychat-scenario-example-dialogue-purpose",
+      "title": "Separate Scenario and Example Dialogue in SpicyChat",
+      "readerQuestion": "Which details belong in SpicyChat Scenario and Example Dialogue?",
+      "releaseAt": "2026-12-01T09:00:00.000Z",
+      "notBefore": "2026-12-01T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-16",
+      "reviewedSha256": "40abf3f2416eda1182aa46d0366c00b296c383075d351f079168cdcbcddc18b8",
+      "wordCount": 134,
+      "editorialIntent": "Write the scene facts once and use an example to show how the fictional character speaks.",
+      "sources": [
+        [
+          "SpicyChat Advanced Settings",
+          "https://docs.spicychat.ai/product-guides/creating-chatbots/advanced-settings"
+        ],
+        [
+          "SpicyChat greeting guide",
+          "https://docs.spicychat.ai/product-guides/creating-chatbots/greeting"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,
