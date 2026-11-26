@@ -214,6 +214,56 @@
           "https://docs.spicychat.ai/product-guides/creating-chatbots/greeting"
         ]
       ]
+    },
+    {
+      "order": 9,
+      "slug": "spicychat-rulebook-chat-persona-character-priority",
+      "title": "SpicyChat Rulebooks: Check Which Attachment Takes Priority",
+      "readerQuestion": "Why is the Rulebook in a chat different from the one attached to the character?",
+      "releaseAt": "2026-12-08T09:00:00.000Z",
+      "notBefore": "2026-12-08T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-26",
+      "reviewedSha256": "0867ff528502c9f30ec4efc40ade9aac9e0fdacf865096afe3348e2d7205ca98",
+      "wordCount": 352,
+      "editorialIntent": "Review the documented chat, persona and character priority, and distinguish new-chat defaults from an explicit attachment to an older conversation.",
+      "sources": [
+        [
+          "SpicyChat documentation: Rulebooks",
+          "https://docs.spicychat.ai/product-guides/rulebooks"
+        ],
+        [
+          "SpicyChat documentation: using a Rulebook in chat",
+          "https://docs.spicychat.ai/product-guides/rulebooks/using-a-rulebook-in-chat"
+        ]
+      ]
+    },
+    {
+      "order": 10,
+      "slug": "spicychat-director-mode-one-concrete-loop-correction",
+      "title": "SpicyChat Director Mode: Replace a Repeated Loop With One Clue",
+      "readerQuestion": "What should I write when a character keeps circling the same scene without offering a useful next detail?",
+      "releaseAt": "2026-12-15T09:00:00.000Z",
+      "notBefore": "2026-12-15T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-26",
+      "reviewedSha256": "3d54bd0403c88f55b13d6111ddc76ab11a247e4b99119d5bf5930379d3526fd2",
+      "wordCount": 367,
+      "editorialIntent": "Use the documented separate /cmd line for one concrete course correction, preserve the character’s voice and review the next response.",
+      "sources": [
+        [
+          "SpicyChat documentation: Director Mode",
+          "https://docs.spicychat.ai/product-guides/director-mode"
+        ],
+        [
+          "SpicyChat documentation: personality",
+          "https://docs.spicychat.ai/product-guides/creating-chatbots/personality"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

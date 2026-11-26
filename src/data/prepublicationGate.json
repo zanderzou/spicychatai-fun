@@ -321,6 +321,122 @@
       ],
       "observations": [],
       "certificateDigest": "8af956f07fbc5f342971ce58bdc1c8a220d441abe7ee0bf05ee61776096d2287"
+    },
+    "spicychat-rulebook-chat-persona-character-priority": {
+      "schemaVersion": 1,
+      "domain": "spicychatai.fun",
+      "slug": "spicychat-rulebook-chat-persona-character-priority",
+      "order": 9,
+      "releaseAt": "2026-12-08T09:00:00.000Z",
+      "activationAt": "2026-12-08T09:00:00.000Z",
+      "contentSha256": "0867ff528502c9f30ec4efc40ade9aac9e0fdacf865096afe3348e2d7205ca98",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-11-26T11:49:18.483Z",
+      "factsCheckedAt": "2026-11-26T11:49:18.483Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed."
+      },
+      "officialSources": [
+        {
+          "name": "SpicyChat documentation: Rulebooks",
+          "url": "https://docs.spicychat.ai/product-guides/rulebooks",
+          "note": "Read current Rulebook meters and character/persona/chat attachment paths. No creation speed, guaranteed score accuracy or automatic dialogue compliance promised.",
+          "observedOn": "2026-11-26",
+          "webRecord": "turn1161view1",
+          "checkedAt": "2026-11-26T11:49:18.483Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-two-blogs/spicychat-rulebook-chat-persona-character-priority.json",
+              "sha256": "9b5c03df386861bc8660295df168af1558471e9cbe7dbe693f07ab9c4a7272dd"
+            }
+          ]
+        },
+        {
+          "name": "SpicyChat documentation: using a Rulebook in chat",
+          "url": "https://docs.spicychat.ai/product-guides/rulebooks/using-a-rulebook-in-chat",
+          "note": "Read current one-chat > persona > character/group priority, new-chat scope for defaults, explicit chat attachment for older chats, and web/mobile editing difference.",
+          "observedOn": "2026-11-26",
+          "webRecord": "turn1160view1",
+          "checkedAt": "2026-11-26T11:49:18.483Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-two-blogs/spicychat-rulebook-chat-persona-character-priority.json",
+              "sha256": "9b5c03df386861bc8660295df168af1558471e9cbe7dbe693f07ab9c4a7272dd"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "63d26c4ed0fa0ddcf9188224a31622b41e0e5dc74869eabb53272713e4ca49b8"
+    },
+    "spicychat-director-mode-one-concrete-loop-correction": {
+      "schemaVersion": 1,
+      "domain": "spicychatai.fun",
+      "slug": "spicychat-director-mode-one-concrete-loop-correction",
+      "order": 10,
+      "releaseAt": "2026-12-15T09:00:00.000Z",
+      "activationAt": "2026-12-15T09:00:00.000Z",
+      "contentSha256": "3d54bd0403c88f55b13d6111ddc76ab11a247e4b99119d5bf5930379d3526fd2",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-11-26T11:49:18.483Z",
+      "factsCheckedAt": "2026-11-26T11:49:18.483Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed."
+      },
+      "officialSources": [
+        {
+          "name": "SpicyChat documentation: Director Mode",
+          "url": "https://docs.spicychat.ai/product-guides/director-mode",
+          "note": "Read /cmd on a separate new line after message, not in-character message content, variable model responsiveness and loop-breaking course correction. No guaranteed success or exact instruction lifetime inferred.",
+          "observedOn": "2026-11-26",
+          "webRecord": "turn1161view0",
+          "checkedAt": "2026-11-26T11:49:18.483Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-two-blogs/spicychat-director-mode-one-concrete-loop-correction.json",
+              "sha256": "dcc94b35c339d68c73ceb3ce9d44489b086bb5274915b3a598b70284ba27722c"
+            }
+          ]
+        },
+        {
+          "name": "SpicyChat documentation: personality",
+          "url": "https://docs.spicychat.ai/product-guides/creating-chatbots/personality",
+          "note": "Read natural-language personality description and behavioral cues. Original scene example, no account operation or invented special personality syntax.",
+          "observedOn": "2026-11-26",
+          "webRecord": "turn1132view0",
+          "checkedAt": "2026-11-26T11:49:18.483Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-two-blogs/spicychat-director-mode-one-concrete-loop-correction.json",
+              "sha256": "dcc94b35c339d68c73ceb3ce9d44489b086bb5274915b3a598b70284ba27722c"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "980a2fbee7491c5276b70c437fe327e0aae9495c7f31f45965431dc034c9509b"
     }
   }
 }

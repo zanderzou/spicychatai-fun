@@ -1,0 +1,53 @@
+{
+  "domain": "spicychatai.fun",
+  "slug": "spicychat-rulebook-chat-persona-character-priority",
+  "order": 9,
+  "reviewedAt": "2026-11-26T11:49:18.483Z",
+  "factsCheckedAt": "2026-11-26T11:49:18.483Z",
+  "contentSha256": "0867ff528502c9f30ec4efc40ade9aac9e0fdacf865096afe3348e2d7205ca98",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "releaseAt": "2026-12-08T09:00:00.000Z",
+  "readerQuestion": "Why is the Rulebook in a chat different from the one attached to the character?",
+  "applicableClaims": [
+    {
+      "name": "SpicyChat documentation: Rulebooks",
+      "url": "https://docs.spicychat.ai/product-guides/rulebooks",
+      "note": "Read current Rulebook meters and character/persona/chat attachment paths. No creation speed, guaranteed score accuracy or automatic dialogue compliance promised.",
+      "observedOn": "2026-11-26",
+      "webRecord": "turn1161view1"
+    },
+    {
+      "name": "SpicyChat documentation: using a Rulebook in chat",
+      "url": "https://docs.spicychat.ai/product-guides/rulebooks/using-a-rulebook-in-chat",
+      "note": "Read current one-chat > persona > character/group priority, new-chat scope for defaults, explicit chat attachment for older chats, and web/mobile editing difference.",
+      "observedOn": "2026-11-26",
+      "webRecord": "turn1160view1"
+    }
+  ],
+  "exampleType": "Original illustrative guidance, not an unperformed product test",
+  "proofOfExistingPublicPrefix": "research/prepublish-tested-seo-20261023/runs/2026-11-26-two-blogs-per-site/sites/spicychatai.fun/baseline.json",
+  "illustration": {
+    "path": "public/assets/editorial-spicychat-rulebook-chat-persona-character-priority.webp",
+    "sha256": "39dd45134d99770f41deae60204e39fc48c0ec9b056c10a6f85028bec134c8c4",
+    "originalPngSha256": "cf376aa03c1b5d67c8bd70b8a38c3d92f24b91fb2a01f1d5342cd29b16d9757b",
+    "width": 1672,
+    "height": 941,
+    "type": "Original imagegen editorial artwork",
+    "alt": "An original adult fictional woman selects one gold-edged card near three separate closed rule journals on a rooftop game table.",
+    "deliveryConversion": "WebP quality 92; original dimensions retained; no content alteration",
+    "visuallyReviewed": true
+  },
+  "editorialReview": {
+    "readerAction": "Review the documented chat, persona and character priority, and distinguish new-chat defaults from an explicit attachment to an older conversation.",
+    "wordCount": 352,
+    "sourceLinksKeptInPrivateEvidence": true,
+    "factBasis": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed.",
+    "reviewBasis": {
+      "intent": "Why is the Rulebook in a chat different from the one attached to the character?",
+      "independentValue": "Review the documented chat, persona and character priority, and distinguish new-chat defaults from an explicit attachment to an older conversation.",
+      "image": "An original adult fictional woman selects one gold-edged card near three separate closed rule journals on a rooftop game table.",
+      "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
+      "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
+    }
+  }
+}

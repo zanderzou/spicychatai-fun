@@ -1,0 +1,53 @@
+{
+  "domain": "spicychatai.fun",
+  "slug": "spicychat-director-mode-one-concrete-loop-correction",
+  "order": 10,
+  "reviewedAt": "2026-11-26T11:49:18.483Z",
+  "factsCheckedAt": "2026-11-26T11:49:18.483Z",
+  "contentSha256": "3d54bd0403c88f55b13d6111ddc76ab11a247e4b99119d5bf5930379d3526fd2",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "releaseAt": "2026-12-15T09:00:00.000Z",
+  "readerQuestion": "What should I write when a character keeps circling the same scene without offering a useful next detail?",
+  "applicableClaims": [
+    {
+      "name": "SpicyChat documentation: Director Mode",
+      "url": "https://docs.spicychat.ai/product-guides/director-mode",
+      "note": "Read /cmd on a separate new line after message, not in-character message content, variable model responsiveness and loop-breaking course correction. No guaranteed success or exact instruction lifetime inferred.",
+      "observedOn": "2026-11-26",
+      "webRecord": "turn1161view0"
+    },
+    {
+      "name": "SpicyChat documentation: personality",
+      "url": "https://docs.spicychat.ai/product-guides/creating-chatbots/personality",
+      "note": "Read natural-language personality description and behavioral cues. Original scene example, no account operation or invented special personality syntax.",
+      "observedOn": "2026-11-26",
+      "webRecord": "turn1132view0"
+    }
+  ],
+  "exampleType": "Original illustrative guidance, not an unperformed product test",
+  "proofOfExistingPublicPrefix": "research/prepublish-tested-seo-20261023/runs/2026-11-26-two-blogs-per-site/sites/spicychatai.fun/baseline.json",
+  "illustration": {
+    "path": "public/assets/editorial-spicychat-director-mode-one-concrete-loop-correction.webp",
+    "sha256": "2b6efc14572bbb56f821606ce5ef039df1e88aa5913b04a3b9e6f2fa9d5fdd9f",
+    "originalPngSha256": "10954b1eebb17a1cd8b8dc0fc27d4f1958e1d284d4438f327c647613fb826dc5",
+    "width": 1672,
+    "height": 941,
+    "type": "Original imagegen editorial artwork",
+    "alt": "An original adult fictional woman points toward a green ribbon on a closed conservatory gate while a blank cue card rests on a stone ledge.",
+    "deliveryConversion": "WebP quality 92; original dimensions retained; no content alteration",
+    "visuallyReviewed": true
+  },
+  "editorialReview": {
+    "readerAction": "Use the documented separate /cmd line for one concrete course correction, preserve the character’s voice and review the next response.",
+    "wordCount": 367,
+    "sourceLinksKeptInPrivateEvidence": true,
+    "factBasis": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed.",
+    "reviewBasis": {
+      "intent": "What should I write when a character keeps circling the same scene without offering a useful next detail?",
+      "independentValue": "Use the documented separate /cmd line for one concrete course correction, preserve the character’s voice and review the next response.",
+      "image": "An original adult fictional woman points toward a green ribbon on a closed conservatory gate while a blank cue card rests on a stone ledge.",
+      "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
+      "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
+    }
+  }
+}
