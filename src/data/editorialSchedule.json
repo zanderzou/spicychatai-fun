@@ -226,7 +226,7 @@
       "approved": true,
       "status": "editorially-reviewed",
       "sourcesCheckedAt": "2026-11-26",
-      "reviewedSha256": "0867ff528502c9f30ec4efc40ade9aac9e0fdacf865096afe3348e2d7205ca98",
+      "reviewedSha256": "d1e12f1abbb53d155dc6eaecce16e68028cbd12afafdb4ec5d6451bd663c9c0f",
       "wordCount": 352,
       "editorialIntent": "Review the documented chat, persona and character priority, and distinguish new-chat defaults from an explicit attachment to an older conversation.",
       "sources": [
@@ -251,7 +251,7 @@
       "approved": true,
       "status": "editorially-reviewed",
       "sourcesCheckedAt": "2026-11-26",
-      "reviewedSha256": "3d54bd0403c88f55b13d6111ddc76ab11a247e4b99119d5bf5930379d3526fd2",
+      "reviewedSha256": "a60c58478032c275e9920799dbba264e98716838795fbfc371bbbb2881822a39",
       "wordCount": 367,
       "editorialIntent": "Use the documented separate /cmd line for one concrete course correction, preserve the character’s voice and review the next response.",
       "sources": [
@@ -262,6 +262,56 @@
         [
           "SpicyChat documentation: personality",
           "https://docs.spicychat.ai/product-guides/creating-chatbots/personality"
+        ]
+      ]
+    },
+    {
+      "order": 11,
+      "slug": "spicychat-clone-conversation-try-a-different-story-branch",
+      "title": "Try a Different Story Branch With SpicyChat Clone Conversation",
+      "readerQuestion": "How can I explore a different choice from a SpicyChat conversation and keep the original available?",
+      "releaseAt": "2026-12-22T09:00:00.000Z",
+      "notBefore": "2026-12-22T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-27",
+      "reviewedSha256": "3841ccf1ca02286b30841c939e53e6c37cd6715dbd6b947fec0880a4b47c6bd7",
+      "wordCount": 275,
+      "editorialIntent": "Find a clear story fork, choose a full or partial clone and confirm the starting facts before writing the alternative.",
+      "sources": [
+        [
+          "SpicyChat documentation: Character Chats",
+          "https://docs.spicychat.ai/product-guides/character-chats"
+        ],
+        [
+          "SpicyChat documentation: Using a Rulebook in Chat",
+          "https://docs.spicychat.ai/product-guides/rulebooks/using-a-rulebook-in-chat"
+        ]
+      ]
+    },
+    {
+      "order": 12,
+      "slug": "spicychat-unlisted-character-and-private-definition-controls",
+      "title": "Share an Unlisted SpicyChat Character With a Private Definition",
+      "readerQuestion": "Which SpicyChat settings let someone open a character link while keeping the writing notes hidden from other users?",
+      "releaseAt": "2026-12-29T09:00:00.000Z",
+      "notBefore": "2026-12-29T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-27",
+      "reviewedSha256": "58a79947804fa21835b8f8ecfca3114cb7ecb8d290d1da540269e5161af5c393",
+      "wordCount": 279,
+      "editorialIntent": "Set character access for link sharing and check the separate setting that controls personality, scenario and example dialogue visibility.",
+      "sources": [
+        [
+          "SpicyChat documentation: Visibility",
+          "https://docs.spicychat.ai/product-guides/creating-chatbots/visibility"
+        ],
+        [
+          "SpicyChat documentation: Characters",
+          "https://docs.spicychat.ai/product-guides/characters"
         ]
       ]
     }

@@ -2,7 +2,7 @@
 title: "SpicyChat Director Mode: Replace a Repeated Loop With One Clue"
 description: "Use the documented separate /cmd line for one concrete course correction, preserve the character’s voice and review the next response."
 publishDate: "2026-12-15"
-updatedDate: "2026-12-15"
+updatedDate: "2026-11-26"
 category: "Practical Guides"
 readTime: "2 min read"
 answer: "Use the documented separate /cmd line for one concrete course correction, preserve the character’s voice and review the next response."

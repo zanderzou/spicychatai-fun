@@ -2,7 +2,7 @@
 title: "SpicyChat Rulebooks: Check Which Attachment Takes Priority"
 description: "Review the documented chat, persona and character priority, and distinguish new-chat defaults from an explicit attachment to an older conversation."
 publishDate: "2026-12-08"
-updatedDate: "2026-12-08"
+updatedDate: "2026-11-26"
 category: "Practical Guides"
 readTime: "2 min read"
 answer: "Review the documented chat, persona and character priority, and distinguish new-chat defaults from an explicit attachment to an older conversation."

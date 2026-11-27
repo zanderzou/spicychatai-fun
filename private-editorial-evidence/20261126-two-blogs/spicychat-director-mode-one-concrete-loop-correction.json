@@ -4,7 +4,7 @@
   "order": 10,
   "reviewedAt": "2026-11-26T11:49:18.483Z",
   "factsCheckedAt": "2026-11-26T11:49:18.483Z",
-  "contentSha256": "3d54bd0403c88f55b13d6111ddc76ab11a247e4b99119d5bf5930379d3526fd2",
+  "contentSha256": "a60c58478032c275e9920799dbba264e98716838795fbfc371bbbb2881822a39",
   "reviewStandard": "portfolio-basic-quality-20261027",
   "releaseAt": "2026-12-15T09:00:00.000Z",
   "readerQuestion": "What should I write when a character keeps circling the same scene without offering a useful next detail?",
@@ -49,5 +49,12 @@
       "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
       "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
     }
+  },
+  "reviewDateCorrection": {
+    "checkedAt": "2026-11-27T01:15:28.712Z",
+    "originalVerifiedReviewDate": "2026-11-26",
+    "previousContentSha256": "3d54bd0403c88f55b13d6111ddc76ab11a247e4b99119d5bf5930379d3526fd2",
+    "previousCertificateDigest": "980a2fbee7491c5276b70c437fe327e0aae9495c7f31f45965431dc034c9509b",
+    "change": "Use the real editorial review date in updatedDate. The published date, activation time, body, artwork, sources and previous review remain the same."
   }
 }

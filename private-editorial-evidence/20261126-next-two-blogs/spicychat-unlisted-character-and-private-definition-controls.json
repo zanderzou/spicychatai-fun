@@ -1,0 +1,59 @@
+{
+  "domain": "spicychatai.fun",
+  "slug": "spicychat-unlisted-character-and-private-definition-controls",
+  "order": 12,
+  "reviewedAt": "2026-11-27T01:15:20.188Z",
+  "factsCheckedAt": "2026-11-27T01:15:20.188Z",
+  "contentSha256": "58a79947804fa21835b8f8ecfca3114cb7ecb8d290d1da540269e5161af5c393",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "releaseAt": "2026-12-29T09:00:00.000Z",
+  "readerQuestion": "Which SpicyChat settings let someone open a character link while keeping the writing notes hidden from other users?",
+  "applicableClaims": [
+    {
+      "name": "SpicyChat documentation: Visibility",
+      "url": "https://docs.spicychat.ai/product-guides/creating-chatbots/visibility",
+      "note": "Opened current Character Visibility and Definition Visibility. Unlisted stays out of public listings and search but permits access by link. Private character links do not give others access. Private definition hides personality, scenario and example dialogue from other users. Staff moderation can still apply.",
+      "observedOn": "2026-11-27",
+      "webRecord": "turn1208view1"
+    },
+    {
+      "name": "SpicyChat documentation: Characters",
+      "url": "https://docs.spicychat.ai/product-guides/characters",
+      "note": "Opened current character profile and sharing instructions. Title, tags and greeting can be viewed on the profile. The creator determines whether more definition details appear. No promise about saved conversations after visibility changes.",
+      "observedOn": "2026-11-27",
+      "webRecord": "turn1208view0"
+    }
+  ],
+  "exampleType": "Original illustrative guidance, not an unperformed product test",
+  "proofOfExistingPublicPrefix": "research/prepublish-tested-seo-20261023/runs/2026-11-26-next-two-blogs-per-site/sites/spicychatai.fun/baseline.json",
+  "illustration": {
+    "path": "public/assets/editorial-spicychat-unlisted-character-and-private-definition-controls.webp",
+    "sha256": "bfbef275472a562dc7839aac94de73a54e617da1f80066f847d66dae6e3fce4f",
+    "originalPngSha256": "53a0d32e47372076e0b3bf85eae638944600061d4fac3ac3ad45a2e20af7a803",
+    "width": 1672,
+    "height": 941,
+    "type": "Original imagegen editorial artwork",
+    "alt": "A fictional gallery host rests a hand on a closed notebook beside an open exhibition display.",
+    "deliveryConversion": "WebP quality 92; original dimensions retained; no content alteration",
+    "visuallyReviewed": true
+  },
+  "editorialReview": {
+    "readerAction": "Set character access for link sharing and check the separate setting that controls personality, scenario and example dialogue visibility.",
+    "wordCount": 279,
+    "sourceLinksKeptInPrivateEvidence": true,
+    "factBasis": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed.",
+    "reviewBasis": {
+      "intent": "Which SpicyChat settings let someone open a character link while keeping the writing notes hidden from other users?",
+      "independentValue": "Set character access for link sharing and check the separate setting that controls personality, scenario and example dialogue visibility.",
+      "image": "A fictional gallery host rests a hand on a closed notebook beside an open exhibition display.",
+      "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
+      "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
+    }
+  },
+  "stylePolish": {
+    "checkedAt": "2026-11-27T01:25:43.342Z",
+    "previousContentSha256": "1634676af563ee4aa828243cbafb4966b01ab8302e26135708c650a2e4c9892a",
+    "previousCertificateDigest": "17244c784505ec5d29cf696f6e48e380546a36570617d893ee59d114d404f56e",
+    "change": "One wording adjustment. The factual claims, original art, source checks, review and activation dates are preserved."
+  }
+}

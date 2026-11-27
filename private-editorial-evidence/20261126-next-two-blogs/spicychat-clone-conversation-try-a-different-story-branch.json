@@ -1,0 +1,53 @@
+{
+  "domain": "spicychatai.fun",
+  "slug": "spicychat-clone-conversation-try-a-different-story-branch",
+  "order": 11,
+  "reviewedAt": "2026-11-27T01:15:20.188Z",
+  "factsCheckedAt": "2026-11-27T01:15:20.188Z",
+  "contentSha256": "3841ccf1ca02286b30841c939e53e6c37cd6715dbd6b947fec0880a4b47c6bd7",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "releaseAt": "2026-12-22T09:00:00.000Z",
+  "readerQuestion": "How can I explore a different choice from a SpicyChat conversation and keep the original available?",
+  "applicableClaims": [
+    {
+      "name": "SpicyChat documentation: Character Chats",
+      "url": "https://docs.spicychat.ai/product-guides/character-chats",
+      "note": "Opened the current cloning and saved-chat instructions. They describe Clone Conversation, title, full or partial copy, and View Saved Chats. The instructions do not establish how all attachments or stored memory are copied.",
+      "observedOn": "2026-11-27",
+      "webRecord": "turn1208view2"
+    },
+    {
+      "name": "SpicyChat documentation: Using a Rulebook in Chat",
+      "url": "https://docs.spicychat.ai/product-guides/rulebooks/using-a-rulebook-in-chat",
+      "note": "Opened and read current attachment scopes and priority. Relevant to checking the effective conditions before comparing an original conversation with a clone. No clone inheritance behavior inferred.",
+      "observedOn": "2026-11-27",
+      "webRecord": "turn1208view3"
+    }
+  ],
+  "exampleType": "Original illustrative guidance, not an unperformed product test",
+  "proofOfExistingPublicPrefix": "research/prepublish-tested-seo-20261023/runs/2026-11-26-next-two-blogs-per-site/sites/spicychatai.fun/baseline.json",
+  "illustration": {
+    "path": "public/assets/editorial-spicychat-clone-conversation-try-a-different-story-branch.webp",
+    "sha256": "a00029027c7c6168ec8d68372e53342e99e2278198a099c0f248b59bd23dbe61",
+    "originalPngSha256": "b0b0c72a325614ae90a2a341089e307e40344dc881d63b1a99cda8b17d75d236",
+    "width": 1672,
+    "height": 941,
+    "type": "Original imagegen editorial artwork",
+    "alt": "A fictional curator stands at a shared gallery landing with an amber corridor and a violet corridor ahead.",
+    "deliveryConversion": "WebP quality 92; original dimensions retained; no content alteration",
+    "visuallyReviewed": true
+  },
+  "editorialReview": {
+    "readerAction": "Find a clear story fork, choose a full or partial clone and confirm the starting facts before writing the alternative.",
+    "wordCount": 275,
+    "sourceLinksKeptInPrivateEvidence": true,
+    "factBasis": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed.",
+    "reviewBasis": {
+      "intent": "How can I explore a different choice from a SpicyChat conversation and keep the original available?",
+      "independentValue": "Find a clear story fork, choose a full or partial clone and confirm the starting facts before writing the alternative.",
+      "image": "A fictional curator stands at a shared gallery landing with an amber corridor and a violet corridor ahead.",
+      "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
+      "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
+    }
+  }
+}

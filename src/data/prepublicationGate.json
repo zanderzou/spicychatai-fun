@@ -329,7 +329,7 @@
       "order": 9,
       "releaseAt": "2026-12-08T09:00:00.000Z",
       "activationAt": "2026-12-08T09:00:00.000Z",
-      "contentSha256": "0867ff528502c9f30ec4efc40ade9aac9e0fdacf865096afe3348e2d7205ca98",
+      "contentSha256": "d1e12f1abbb53d155dc6eaecce16e68028cbd12afafdb4ec5d6451bd663c9c0f",
       "skill": {
         "name": "write-tested-seo",
         "version": "1.5"
@@ -357,7 +357,7 @@
           "evidence": [
             {
               "path": "private-editorial-evidence/20261126-two-blogs/spicychat-rulebook-chat-persona-character-priority.json",
-              "sha256": "9b5c03df386861bc8660295df168af1558471e9cbe7dbe693f07ab9c4a7272dd"
+              "sha256": "6e0ab9e6400d39e55f67b3fdd422606026a94fcf9dacfed5f389ae3c5aa76100"
             }
           ]
         },
@@ -372,13 +372,13 @@
           "evidence": [
             {
               "path": "private-editorial-evidence/20261126-two-blogs/spicychat-rulebook-chat-persona-character-priority.json",
-              "sha256": "9b5c03df386861bc8660295df168af1558471e9cbe7dbe693f07ab9c4a7272dd"
+              "sha256": "6e0ab9e6400d39e55f67b3fdd422606026a94fcf9dacfed5f389ae3c5aa76100"
             }
           ]
         }
       ],
       "observations": [],
-      "certificateDigest": "63d26c4ed0fa0ddcf9188224a31622b41e0e5dc74869eabb53272713e4ca49b8"
+      "certificateDigest": "d33168bf2e89090453d64905f90984bc36b398d49bc7f3f95d3fc25c21acf1a5"
     },
     "spicychat-director-mode-one-concrete-loop-correction": {
       "schemaVersion": 1,
@@ -387,7 +387,7 @@
       "order": 10,
       "releaseAt": "2026-12-15T09:00:00.000Z",
       "activationAt": "2026-12-15T09:00:00.000Z",
-      "contentSha256": "3d54bd0403c88f55b13d6111ddc76ab11a247e4b99119d5bf5930379d3526fd2",
+      "contentSha256": "a60c58478032c275e9920799dbba264e98716838795fbfc371bbbb2881822a39",
       "skill": {
         "name": "write-tested-seo",
         "version": "1.5"
@@ -415,7 +415,7 @@
           "evidence": [
             {
               "path": "private-editorial-evidence/20261126-two-blogs/spicychat-director-mode-one-concrete-loop-correction.json",
-              "sha256": "dcc94b35c339d68c73ceb3ce9d44489b086bb5274915b3a598b70284ba27722c"
+              "sha256": "43c7dca4e9703a8d9d1ebc614517765ffd83c9c5b7273fa9521d38ff58ca927b"
             }
           ]
         },
@@ -430,13 +430,129 @@
           "evidence": [
             {
               "path": "private-editorial-evidence/20261126-two-blogs/spicychat-director-mode-one-concrete-loop-correction.json",
-              "sha256": "dcc94b35c339d68c73ceb3ce9d44489b086bb5274915b3a598b70284ba27722c"
+              "sha256": "43c7dca4e9703a8d9d1ebc614517765ffd83c9c5b7273fa9521d38ff58ca927b"
             }
           ]
         }
       ],
       "observations": [],
-      "certificateDigest": "980a2fbee7491c5276b70c437fe327e0aae9495c7f31f45965431dc034c9509b"
+      "certificateDigest": "a0fcfe3e6ca821575140fb07dfb473795b88e5e583dc6aec91473f0bf3fdd969"
+    },
+    "spicychat-clone-conversation-try-a-different-story-branch": {
+      "schemaVersion": 1,
+      "domain": "spicychatai.fun",
+      "slug": "spicychat-clone-conversation-try-a-different-story-branch",
+      "order": 11,
+      "releaseAt": "2026-12-22T09:00:00.000Z",
+      "activationAt": "2026-12-22T09:00:00.000Z",
+      "contentSha256": "3841ccf1ca02286b30841c939e53e6c37cd6715dbd6b947fec0880a4b47c6bd7",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-11-27T01:15:20.188Z",
+      "factsCheckedAt": "2026-11-27T01:15:20.188Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed."
+      },
+      "officialSources": [
+        {
+          "name": "SpicyChat documentation: Character Chats",
+          "url": "https://docs.spicychat.ai/product-guides/character-chats",
+          "note": "Opened the current cloning and saved-chat instructions. They describe Clone Conversation, title, full or partial copy, and View Saved Chats. The instructions do not establish how all attachments or stored memory are copied.",
+          "observedOn": "2026-11-27",
+          "webRecord": "turn1208view2",
+          "checkedAt": "2026-11-27T01:15:20.188Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-next-two-blogs/spicychat-clone-conversation-try-a-different-story-branch.json",
+              "sha256": "ad0fa8125981d9c93c73b461c3dd9a403f09ea86d474c80950489e93589ecc66"
+            }
+          ]
+        },
+        {
+          "name": "SpicyChat documentation: Using a Rulebook in Chat",
+          "url": "https://docs.spicychat.ai/product-guides/rulebooks/using-a-rulebook-in-chat",
+          "note": "Opened and read current attachment scopes and priority. Relevant to checking the effective conditions before comparing an original conversation with a clone. No clone inheritance behavior inferred.",
+          "observedOn": "2026-11-27",
+          "webRecord": "turn1208view3",
+          "checkedAt": "2026-11-27T01:15:20.188Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-next-two-blogs/spicychat-clone-conversation-try-a-different-story-branch.json",
+              "sha256": "ad0fa8125981d9c93c73b461c3dd9a403f09ea86d474c80950489e93589ecc66"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "3bd108447b11286a4e0c90c36d58fd163f036cb7a117307cd0c041d1cebfb65a"
+    },
+    "spicychat-unlisted-character-and-private-definition-controls": {
+      "schemaVersion": 1,
+      "domain": "spicychatai.fun",
+      "slug": "spicychat-unlisted-character-and-private-definition-controls",
+      "order": 12,
+      "releaseAt": "2026-12-29T09:00:00.000Z",
+      "activationAt": "2026-12-29T09:00:00.000Z",
+      "contentSha256": "58a79947804fa21835b8f8ecfca3114cb7ecb8d290d1da540269e5161af5c393",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-11-27T01:15:20.188Z",
+      "factsCheckedAt": "2026-11-27T01:15:20.188Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed."
+      },
+      "officialSources": [
+        {
+          "name": "SpicyChat documentation: Visibility",
+          "url": "https://docs.spicychat.ai/product-guides/creating-chatbots/visibility",
+          "note": "Opened current Character Visibility and Definition Visibility. Unlisted stays out of public listings and search but permits access by link. Private character links do not give others access. Private definition hides personality, scenario and example dialogue from other users. Staff moderation can still apply.",
+          "observedOn": "2026-11-27",
+          "webRecord": "turn1208view1",
+          "checkedAt": "2026-11-27T01:15:20.188Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-next-two-blogs/spicychat-unlisted-character-and-private-definition-controls.json",
+              "sha256": "ffa3d02705247567170f8ed07d63a6aac378a73e29c6940b7e482076dbec4b6f"
+            }
+          ]
+        },
+        {
+          "name": "SpicyChat documentation: Characters",
+          "url": "https://docs.spicychat.ai/product-guides/characters",
+          "note": "Opened current character profile and sharing instructions. Title, tags and greeting can be viewed on the profile. The creator determines whether more definition details appear. No promise about saved conversations after visibility changes.",
+          "observedOn": "2026-11-27",
+          "webRecord": "turn1208view0",
+          "checkedAt": "2026-11-27T01:15:20.188Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-next-two-blogs/spicychat-unlisted-character-and-private-definition-controls.json",
+              "sha256": "ffa3d02705247567170f8ed07d63a6aac378a73e29c6940b7e482076dbec4b6f"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "2c64c614b30e5d9082a78837485a1a5bd0c1a8398155a74166241fbd8402659c"
     }
   }
 }

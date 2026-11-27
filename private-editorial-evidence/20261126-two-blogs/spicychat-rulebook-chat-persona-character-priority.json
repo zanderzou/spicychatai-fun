@@ -4,7 +4,7 @@
   "order": 9,
   "reviewedAt": "2026-11-26T11:49:18.483Z",
   "factsCheckedAt": "2026-11-26T11:49:18.483Z",
-  "contentSha256": "0867ff528502c9f30ec4efc40ade9aac9e0fdacf865096afe3348e2d7205ca98",
+  "contentSha256": "d1e12f1abbb53d155dc6eaecce16e68028cbd12afafdb4ec5d6451bd663c9c0f",
   "reviewStandard": "portfolio-basic-quality-20261027",
   "releaseAt": "2026-12-08T09:00:00.000Z",
   "readerQuestion": "Why is the Rulebook in a chat different from the one attached to the character?",
@@ -49,5 +49,12 @@
       "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
       "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
     }
+  },
+  "reviewDateCorrection": {
+    "checkedAt": "2026-11-27T01:15:28.712Z",
+    "originalVerifiedReviewDate": "2026-11-26",
+    "previousContentSha256": "0867ff528502c9f30ec4efc40ade9aac9e0fdacf865096afe3348e2d7205ca98",
+    "previousCertificateDigest": "63d26c4ed0fa0ddcf9188224a31622b41e0e5dc74869eabb53272713e4ca49b8",
+    "change": "Use the real editorial review date in updatedDate. The published date, activation time, body, artwork, sources and previous review remain the same."
   }
 }
