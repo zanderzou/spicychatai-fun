@@ -553,6 +553,58 @@
       ],
       "observations": [],
       "certificateDigest": "2c64c614b30e5d9082a78837485a1a5bd0c1a8398155a74166241fbd8402659c"
+    },
+    "spicychat-format-spoken-lines-and-actions": {
+      "schemaVersion": 1,
+      "domain": "spicychatai.fun",
+      "slug": "spicychat-format-spoken-lines-and-actions",
+      "order": 13,
+      "releaseAt": "2027-01-05T09:00:00.000Z",
+      "activationAt": "2027-01-05T09:00:00.000Z",
+      "contentSha256": "79756defd082778078f49bd39451bb3bfb88c5d77448bfb9f7c33db9de3d111e",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-01T09:50:07.619Z",
+      "factsCheckedAt": "2026-12-01T09:50:07.619Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed original source-supported guidance and expressly illustrative examples."
+      },
+      "officialSources": [
+        {
+          "name": "docs.spicychat.ai — character chats",
+          "url": "https://docs.spicychat.ai/product-guides/character-chats",
+          "checkedAt": "2026-12-01",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261201-weekly-guide/spicychat-format-spoken-lines-and-actions.json",
+              "sha256": "1b63fb5f060c5b4f4498693b98d4de81acde89291a601daa5abee98ffe018304"
+            }
+          ]
+        },
+        {
+          "name": "docs.spicychat.ai — greeting",
+          "url": "https://docs.spicychat.ai/product-guides/creating-chatbots/greeting",
+          "checkedAt": "2026-12-01",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261201-weekly-guide/spicychat-format-spoken-lines-and-actions.json",
+              "sha256": "1b63fb5f060c5b4f4498693b98d4de81acde89291a601daa5abee98ffe018304"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "84bdaba62599ddad7a16a6a7cf3583f5c053a73a0a02ed480d270c33840e502a"
     }
   }
 }

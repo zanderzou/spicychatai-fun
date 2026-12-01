@@ -1,0 +1,54 @@
+{
+  "domain": "spicychatai.fun",
+  "slug": "spicychat-format-spoken-lines-and-actions",
+  "order": 13,
+  "releaseAt": "2027-01-05T09:00:00.000Z",
+  "reviewedAt": "2026-12-01T09:50:07.619Z",
+  "contentSha256": "79756defd082778078f49bd39451bb3bfb88c5d77448bfb9f7c33db9de3d111e",
+  "readerTask": "Separate stage directions from spoken words so the reader can tell what moved, who spoke, and who gets the next turn.",
+  "sources": [
+    {
+      "url": "https://docs.spicychat.ai/product-guides/character-chats",
+      "note": "SpicyChat documents action text between asterisks and how dialogue and character chat work.",
+      "checkedAt": "2026-12-01",
+      "name": "docs.spicychat.ai — character chats"
+    },
+    {
+      "url": "https://docs.spicychat.ai/product-guides/creating-chatbots/greeting",
+      "note": "The SpicyChat guide explains how an opening greeting establishes the scene and style.",
+      "checkedAt": "2026-12-01",
+      "name": "docs.spicychat.ai — greeting"
+    }
+  ],
+  "articleReview": {
+    "domain": "spicychatai.fun",
+    "slug": "spicychat-format-spoken-lines-and-actions",
+    "guideSha256": "815313589d472ee5f43cae1c26728b8dccad227f5ee1ccf60387cbb3d79d3029",
+    "scores": {
+      "intent": 5,
+      "facts": 4,
+      "value": 5,
+      "readability": 4
+    },
+    "notes": "Literal asterisks appear in inline code and clarify exactly where the spoken question begins.",
+    "checkedAt": "2026-12-01T09:08:45.902Z",
+    "sourceUrls": [
+      "https://docs.spicychat.ai/product-guides/character-chats",
+      "https://docs.spicychat.ai/product-guides/creating-chatbots/greeting"
+    ],
+    "nearbyTopicsReviewed": [
+      "spicychat-vs-character-ai",
+      "spicychat-vs-janitor-ai",
+      "spicychat-edited-message-memory-remains"
+    ]
+  },
+  "illustration": {
+    "alt": "A woman sets a red umbrella on a café counter while her conversation partner waits.",
+    "sha256": "87dac0000579826252e895274976f446f6970ab19d2fc9643fa14e052259f2cf",
+    "path": "public/assets/editorial-spicychat-format-spoken-lines-and-actions.webp",
+    "review": "Visually inspected the final WebP on the numbered editorial proof sheet; alternative text describes the visible objects and action.",
+    "source": "C:\\Users\\zande\\.codex\\generated_images\\01a230bb-e188-7a61-8f40-3fb169231627\\exec-97df417d-cc18-45de-ad2f-b9ec1b61d006.png",
+    "checkedAt": "2026-12-01T09:24:57.780447+00:00"
+  },
+  "experienceClaims": "No account-level product test claimed."
+}

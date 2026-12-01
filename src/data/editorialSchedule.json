@@ -314,6 +314,31 @@
           "https://docs.spicychat.ai/product-guides/characters"
         ]
       ]
+    },
+    {
+      "order": 13,
+      "slug": "spicychat-format-spoken-lines-and-actions",
+      "title": "How to Format Speech and Actions in a SpicyChat Turn",
+      "readerQuestion": "How to Format Speech and Actions in a SpicyChat Turn",
+      "releaseAt": "2027-01-05T09:00:00.000Z",
+      "notBefore": "2027-01-05T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-01",
+      "reviewedSha256": "79756defd082778078f49bd39451bb3bfb88c5d77448bfb9f7c33db9de3d111e",
+      "wordCount": 227,
+      "editorialIntent": "Separate stage directions from spoken words so the reader can tell what moved, who spoke, and who gets the next turn.",
+      "sources": [
+        [
+          "docs.spicychat.ai — character chats",
+          "https://docs.spicychat.ai/product-guides/character-chats"
+        ],
+        [
+          "docs.spicychat.ai — greeting",
+          "https://docs.spicychat.ai/product-guides/creating-chatbots/greeting"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,
