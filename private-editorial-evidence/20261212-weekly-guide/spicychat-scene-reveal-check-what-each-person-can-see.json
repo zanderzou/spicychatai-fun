@@ -1,0 +1,47 @@
+{
+  "domain": "spicychatai.fun",
+  "slug": "spicychat-scene-reveal-check-what-each-person-can-see",
+  "reviewedAt": "2026-12-12T03:22:20.520Z",
+  "releaseAt": "2027-01-12T09:00:00.000Z",
+  "contentSha256": "1106ed874d4844c944b813557a0ff00d76e2a5099c4420558fc166e1c240b9d1",
+  "bodyWords": 1034,
+  "sources": [
+    {
+      "name": "SpicyChat Help: Character Chats",
+      "url": "https://docs.spicychat.ai/product-guides/character-chats",
+      "checkedAt": "2026-12-12T00:00:00.000Z",
+      "supports": "Documents writing actions and describing a roleplay setting in chat. No guarantee of automated viewpoint handling."
+    },
+    {
+      "name": "OpenLearn: Setting",
+      "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=1708&section=2.4",
+      "checkedAt": "2026-12-12T00:00:00.000Z",
+      "supports": "Describes the time and space of a fictional setting."
+    },
+    {
+      "name": "OpenLearn: Reading as a writer",
+      "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=84127&section=3",
+      "checkedAt": "2026-12-12T00:00:00.000Z",
+      "supports": "Discusses set, props, action, and how planted details can gain significance in scenes."
+    }
+  ],
+  "editorialReview": {
+    "standard": "portfolio-basic-quality-20261027",
+    "intent": 5,
+    "facts": 4,
+    "value": 5,
+    "illustration": 4,
+    "readability": 4,
+    "readyForIntegration": 4,
+    "notes": "Original visibly adult cast in formal jackets, no explicit content. Provides a line-of-sight drafting exercise distinct from generic message formatting, order of speaking, and lorebook topics. No account or generation claims.",
+    "wordCount": 1034
+  },
+  "readerTask": "How can I stage a reveal in a SpicyChat story so that only the character with a clear view sees it first?",
+  "illustration": {
+    "path": "public/assets/editorial-spicychat-scene-reveal-check-what-each-person-can-see.webp",
+    "sha256": "e6396afa4265ca1431a6ada762f092020dd666e4e48227ff45e26e626f2ccdd2",
+    "alt": "A fully clothed adult curator in a formal green coat sees a blue banner through an open doorway, while a second adult in a formal plum jacket is behind a partition.",
+    "originalSha256": "eacfa59636a21a53757f70e0f2f658ae3fa537b5fba13a6403cb87fb02a39a41"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}

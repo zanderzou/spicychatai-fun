@@ -339,6 +339,35 @@
           "https://docs.spicychat.ai/product-guides/creating-chatbots/greeting"
         ]
       ]
+    },
+    {
+      "order": 14,
+      "slug": "spicychat-scene-reveal-check-what-each-person-can-see",
+      "title": "Control What Each Character Can See in a SpicyChat Scene",
+      "readerQuestion": "How can I stage a reveal in a SpicyChat story so that only the character with a clear view sees it first?",
+      "releaseAt": "2027-01-12T09:00:00.000Z",
+      "notBefore": "2027-01-12T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-12",
+      "reviewedSha256": "1106ed874d4844c944b813557a0ff00d76e2a5099c4420558fc166e1c240b9d1",
+      "wordCount": 1034,
+      "editorialIntent": "Use a doorway, a simple room sketch, and a visible movement to reveal one story detail without giving every character the same information.",
+      "sources": [
+        [
+          "SpicyChat Help: Character Chats",
+          "https://docs.spicychat.ai/product-guides/character-chats"
+        ],
+        [
+          "OpenLearn: Setting",
+          "https://www.open.edu/openlearn/mod/oucontent/view.php?id=1708&section=2.4"
+        ],
+        [
+          "OpenLearn: Reading as a writer",
+          "https://www.open.edu/openlearn/mod/oucontent/view.php?id=84127&section=3"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

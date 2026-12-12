@@ -605,6 +605,73 @@
       ],
       "observations": [],
       "certificateDigest": "84bdaba62599ddad7a16a6a7cf3583f5c053a73a0a02ed480d270c33840e502a"
+    },
+    "spicychat-scene-reveal-check-what-each-person-can-see": {
+      "schemaVersion": 1,
+      "domain": "spicychatai.fun",
+      "slug": "spicychat-scene-reveal-check-what-each-person-can-see",
+      "order": 14,
+      "releaseAt": "2027-01-12T09:00:00.000Z",
+      "activationAt": "2027-01-12T09:00:00.000Z",
+      "contentSha256": "1106ed874d4844c944b813557a0ff00d76e2a5099c4420558fc166e1c240b9d1",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-12T03:22:20.520Z",
+      "factsCheckedAt": "2026-12-12T03:22:20.520Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "SpicyChat Help: Character Chats",
+          "url": "https://docs.spicychat.ai/product-guides/character-chats",
+          "checkedAt": "2026-12-12T00:00:00.000Z",
+          "supports": "Documents writing actions and describing a roleplay setting in chat. No guarantee of automated viewpoint handling.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/spicychat-scene-reveal-check-what-each-person-can-see.json",
+              "sha256": "bcd545f1fa7f2c5f27a2843777d91bcd96336d9401b9c5a84aa1743fa8b3dbbf"
+            }
+          ]
+        },
+        {
+          "name": "OpenLearn: Setting",
+          "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=1708&section=2.4",
+          "checkedAt": "2026-12-12T00:00:00.000Z",
+          "supports": "Describes the time and space of a fictional setting.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/spicychat-scene-reveal-check-what-each-person-can-see.json",
+              "sha256": "bcd545f1fa7f2c5f27a2843777d91bcd96336d9401b9c5a84aa1743fa8b3dbbf"
+            }
+          ]
+        },
+        {
+          "name": "OpenLearn: Reading as a writer",
+          "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=84127&section=3",
+          "checkedAt": "2026-12-12T00:00:00.000Z",
+          "supports": "Discusses set, props, action, and how planted details can gain significance in scenes.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/spicychat-scene-reveal-check-what-each-person-can-see.json",
+              "sha256": "bcd545f1fa7f2c5f27a2843777d91bcd96336d9401b9c5a84aa1743fa8b3dbbf"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "c7a6d303d6e0b88864e7ca7e48dbd7c44e4f71e122584ae63dc47df9754b2d27"
     }
   }
 }
