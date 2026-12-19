@@ -672,6 +672,60 @@
       ],
       "observations": [],
       "certificateDigest": "c7a6d303d6e0b88864e7ca7e48dbd7c44e4f71e122584ae63dc47df9754b2d27"
+    },
+    "spicychat-world-rule-exception": {
+      "schemaVersion": 1,
+      "domain": "spicychatai.fun",
+      "slug": "spicychat-world-rule-exception",
+      "order": 15,
+      "releaseAt": "2027-01-19T09:00:00.000Z",
+      "activationAt": "2027-01-19T09:00:00.000Z",
+      "contentSha256": "0429fe86fd70860d6851fb58113c34b11a8b243d128b79d90c11f3606d478680",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-19T15:56:03.585Z",
+      "factsCheckedAt": "2026-12-19T15:56:03.585Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "How to Outline - Purdue OWL® - Purdue University",
+          "url": "https://owl.purdue.edu/owl/general_writing/the_writing_process/developing_an_outline/how_to_outline.html",
+          "checkedAt": "2026-12-19T15:14:52.890Z",
+          "supports": "Defining related groups and organizing an outline.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261219-weekly-guide/spicychat-world-rule-exception.json",
+              "sha256": "d6e02ec64b95aafc71dbe7d46775953339ba89cecd17738a16576156fd51722c"
+            }
+          ]
+        },
+        {
+          "name": "Sentence Clarity - Purdue OWL® - Purdue University",
+          "url": "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html",
+          "checkedAt": "2026-12-19T15:14:52.917Z",
+          "supports": "Keeping qualifying phrases close to the action.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261219-weekly-guide/spicychat-world-rule-exception.json",
+              "sha256": "d6e02ec64b95aafc71dbe7d46775953339ba89cecd17738a16576156fd51722c"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "4b071c1753668740667b5339409514e783aebbd00a0e6dfb57bf9bc3260a3f20"
     }
   }
 }

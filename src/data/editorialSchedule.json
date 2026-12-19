@@ -368,6 +368,31 @@
           "https://www.open.edu/openlearn/mod/oucontent/view.php?id=84127&section=3"
         ]
       ]
+    },
+    {
+      "order": 15,
+      "slug": "spicychat-world-rule-exception",
+      "title": "Write a SpicyChat World Rule With a Narrow Exception",
+      "readerQuestion": "How do I explain an exception to a fictional rule without making the rule meaningless?",
+      "releaseAt": "2027-01-19T09:00:00.000Z",
+      "notBefore": "2027-01-19T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-19",
+      "reviewedSha256": "0429fe86fd70860d6851fb58113c34b11a8b243d128b79d90c11f3606d478680",
+      "wordCount": 1068,
+      "editorialIntent": "Design a fictional town where bells fall silent after sunset, then decide who can break the quiet, why and what the neighbors would hear.",
+      "sources": [
+        [
+          "How to Outline - Purdue OWL® - Purdue University",
+          "https://owl.purdue.edu/owl/general_writing/the_writing_process/developing_an_outline/how_to_outline.html"
+        ],
+        [
+          "Sentence Clarity - Purdue OWL® - Purdue University",
+          "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

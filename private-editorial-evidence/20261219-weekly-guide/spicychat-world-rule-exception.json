@@ -1,0 +1,35 @@
+{
+  "domain": "spicychatai.fun",
+  "slug": "spicychat-world-rule-exception",
+  "reviewedAt": "2026-12-19T15:56:03.585Z",
+  "releaseAt": "2027-01-19T09:00:00.000Z",
+  "contentSha256": "0429fe86fd70860d6851fb58113c34b11a8b243d128b79d90c11f3606d478680",
+  "bodyWords": 1068,
+  "sources": [
+    {
+      "name": "How to Outline - Purdue OWL® - Purdue University",
+      "url": "https://owl.purdue.edu/owl/general_writing/the_writing_process/developing_an_outline/how_to_outline.html",
+      "checkedAt": "2026-12-19T15:14:52.890Z",
+      "supports": "Defining related groups and organizing an outline."
+    },
+    {
+      "name": "Sentence Clarity - Purdue OWL® - Purdue University",
+      "url": "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html",
+      "checkedAt": "2026-12-19T15:14:52.917Z",
+      "supports": "Keeping qualifying phrases close to the action."
+    }
+  ],
+  "editorialReview": {
+    "standard": "portfolio-basic-quality-20261027",
+    "notes": "Original bell town rule is checked against ordinary use, authorized exceptions and mistakes. No lore retrieval behavior is assumed.",
+    "wordCount": 1068
+  },
+  "readerTask": "How do I explain an exception to a fictional rule without making the rule meaningless?",
+  "illustration": {
+    "path": "public/assets/editorial-spicychat-world-rule-exception.webp",
+    "sha256": "681c660c7ea40ad8515772e23f41e3355f68cdea03ec8319b9a9a13f2f9412d4",
+    "alt": "A quiet town allows the harbor keeper a single special use of the quay bell.",
+    "originalSha256": "2f20c40104c0282c7e07bb1b861245eadd57e486485112f5fbf695a6063abe1a"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}
